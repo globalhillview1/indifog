@@ -1,0 +1,1734 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/akram.khan/Downloads/indifog_website.html -->
+<html lang="en" style="--green: #1E7A3A; --steel: #14201A; --gold: #D4A020; --frost: #EDF5EF; --font-display: &#39;Barlow Condensed&#39;, sans-serif; --font-body: &#39;Inter&#39;, sans-serif;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IndiFog Engineering Works — Fogging Machines</title>
+<link href="./IndiFog Engineering Works — Fogging Machines_files/css2" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --green:    #1E7A3A;
+  --green-lt: #25963F;
+  --green-dk: #155C2C;
+  --steel:    #14201A;
+  --slate:    #1E3028;
+  --silver:   #7A9A85;
+  --frost:    #EDF5EF;
+  --white:    #FFFFFF;
+  --gold:     #D4A020;
+  --fog:      rgba(180,220,190,0.08);
+
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body:    'Inter', sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--white);
+  color: var(--slate);
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--steel);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 48px; height: 66px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.4);
+}
+.nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.nav-logo-icon {
+  width: 40px; height: 40px; background: var(--green);
+  border-radius: 8px; display: flex; align-items: center; justify-content: center;
+}
+.nav-logo-icon svg { width: 22px; height: 22px; fill: white; }
+.logo-text-main {
+  font-family: var(--font-display);
+  font-size: 20px; font-weight: 800; letter-spacing: 0.5px;
+  color: var(--white); line-height: 1;
+}
+.logo-text-main span { color: #6ee89a; }
+.logo-text-sub { font-size: 10px; color: var(--silver); letter-spacing: 2px; text-transform: uppercase; margin-top: 2px; }
+.nav-links { display: flex; gap: 36px; }
+.nav-links a {
+  font-size: 12px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--silver); text-decoration: none; transition: color 0.2s;
+}
+.nav-links a:hover { color: white; }
+.nav-cta {
+  background: var(--green); color: white;
+  padding: 9px 24px; border-radius: 4px;
+  font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  text-decoration: none; transition: background 0.2s;
+}
+.nav-cta:hover { background: var(--green-dk); }
+
+/* ── HERO ── */
+.hero {
+  background: var(--steel);
+  min-height: 600px;
+  display: grid; grid-template-columns: 1fr 1fr;
+  align-items: center;
+  position: relative; overflow: hidden;
+}
+/* Fog particle animation */
+.hero-fog {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 60% 40% at 75% 55%, rgba(30,122,58,0.18) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 20% 70%, rgba(30,122,58,0.08) 0%, transparent 60%);
+}
+.fog-particle {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(120,220,150,0.12) 0%, transparent 70%);
+  animation: floatFog linear infinite;
+}
+@keyframes floatFog {
+  0%   { transform: translateY(0) translateX(0) scale(1); opacity: 0; }
+  20%  { opacity: 1; }
+  80%  { opacity: 0.6; }
+  100% { transform: translateY(-120px) translateX(30px) scale(1.4); opacity: 0; }
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  padding: 80px 60px 80px 80px;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(30,122,58,0.2); border: 1px solid rgba(30,122,58,0.4);
+  border-radius: 2px; padding: 5px 14px;
+  font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+  color: #6ee89a; margin-bottom: 22px;
+}
+.hero-eyebrow::before {
+  content: ''; width: 6px; height: 6px; border-radius: 50%; background: #4ae87a;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.2; } }
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: 72px; font-weight: 900; line-height: 0.93;
+  color: white; text-transform: uppercase; letter-spacing: -1px;
+  margin-bottom: 22px;
+}
+.hero h1 em { font-style: normal; color: #6ee89a; display: block; }
+
+.hero-tagline {
+  font-size: 16px; font-weight: 300; color: var(--silver);
+  line-height: 1.7; max-width: 400px; margin-bottom: 36px;
+}
+.hero-tagline strong { color: white; font-weight: 500; }
+
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--green); color: white;
+  padding: 14px 30px; border-radius: 4px;
+  font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase;
+  text-decoration: none; border: 2px solid var(--green); transition: all 0.2s; display: inline-block;
+}
+.btn-primary:hover { background: var(--green-dk); border-color: var(--green-dk); }
+.btn-outline {
+  background: transparent; color: white;
+  padding: 14px 30px; border-radius: 4px;
+  font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase;
+  text-decoration: none; border: 2px solid rgba(255,255,255,0.2); transition: all 0.2s; display: inline-block;
+}
+.btn-outline:hover { border-color: rgba(255,255,255,0.6); }
+
+/* ── HERO VISUAL ── */
+.hero-visual {
+  position: relative; z-index: 2;
+  display: flex; align-items: center; justify-content: center;
+  padding: 60px 60px 60px 20px;
+}
+.hero-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(110,232,154,0.15);
+  border-radius: 14px; overflow: hidden;
+  width: 100%; max-width: 400px;
+  box-shadow: 0 0 60px rgba(30,122,58,0.2);
+}
+.hero-card-header {
+  background: rgba(30,122,58,0.18);
+  border-bottom: 1px solid rgba(30,122,58,0.3);
+  padding: 10px 16px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.hero-card-header span {
+  font-family: var(--font-display);
+  font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  color: #6ee89a;
+}
+.hero-card-badge {
+  background: var(--green); color: white;
+  font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  padding: 3px 9px; border-radius: 2px;
+}
+.hero-card-img {
+  aspect-ratio: 5/3;
+  background: linear-gradient(135deg, #0a120d, #0f1e12);
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+/* Animated fog from nozzle */
+.fog-anim {
+  position: absolute;
+  border-radius: 50%;
+  animation: fogSpray 3s ease-out infinite;
+}
+@keyframes fogSpray {
+  0%   { transform: translate(0,0) scale(0.4); opacity: 0.7; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(2.5); opacity: 0; }
+}
+
+.hero-card-stats {
+  padding: 14px 16px;
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 8px;
+}
+.hstat { text-align: center; padding: 8px 4px; border: 1px solid rgba(255,255,255,0.07); border-radius: 6px; }
+.hstat-val { font-family: var(--font-display); font-size: 19px; font-weight: 800; color: var(--gold); display: block; }
+.hstat-lbl { font-size: 9px; font-weight: 600; color: var(--silver); letter-spacing: 1.2px; text-transform: uppercase; margin-top: 2px; }
+
+/* ── STATS STRIP ── */
+.stats-strip {
+  background: var(--green);
+  display: grid; grid-template-columns: repeat(4,1fr);
+}
+.stat-item {
+  padding: 26px 24px;
+  border-right: 1px solid rgba(255,255,255,0.2);
+  display: flex; align-items: center; gap: 14px;
+}
+.stat-item:last-child { border-right: none; }
+.stat-icon {
+  width: 44px; height: 44px; flex-shrink: 0;
+  background: rgba(255,255,255,0.15); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+}
+.stat-icon svg { width: 22px; height: 22px; fill: white; }
+.stat-num { font-family: var(--font-display); font-size: 32px; font-weight: 800; color: white; line-height: 1; }
+.stat-label { font-size: 11px; color: rgba(255,255,255,0.75); font-weight: 500; margin-top: 2px; }
+
+/* ── SECTIONS ── */
+.section { padding: 84px 80px; }
+.section-alt { background: var(--frost); }
+
+.section-header { margin-bottom: 52px; }
+.section-eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--green); margin-bottom: 10px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: 46px; font-weight: 800; text-transform: uppercase;
+  color: var(--steel); line-height: 1;
+}
+.section-title span { color: var(--green); }
+.section-line { width: 48px; height: 4px; background: var(--green); border-radius: 2px; margin-top: 16px; }
+.section-desc { font-size: 15px; color: #5a7a65; line-height: 1.75; max-width: 560px; margin-top: 14px; }
+
+/* ── HOW IT WORKS ── */
+.how-grid {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 0;
+  border: 1px solid #D4E8DB; border-radius: 10px; overflow: hidden;
+}
+.how-step {
+  padding: 36px 28px; position: relative;
+  border-right: 1px solid #D4E8DB; background: white;
+}
+.how-step:last-child { border-right: none; }
+.how-step:hover { background: var(--frost); }
+.step-num {
+  font-family: var(--font-display);
+  font-size: 64px; font-weight: 900;
+  color: rgba(30,122,58,0.08);
+  position: absolute; top: 8px; right: 16px;
+  line-height: 1;
+}
+.step-icon {
+  width: 52px; height: 52px; background: rgba(30,122,58,0.1); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
+}
+.step-icon svg { width: 26px; height: 26px; fill: var(--green); }
+.step-title {
+  font-family: var(--font-display);
+  font-size: 20px; font-weight: 700; color: var(--steel);
+  text-transform: uppercase; margin-bottom: 10px;
+}
+.step-desc { font-size: 13px; color: #5a7a65; line-height: 1.7; }
+
+/* ── PRODUCT GRID ── */
+.products-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+}
+.product-card {
+  background: white; border: 1px solid #D8EAE0; border-radius: 10px;
+  overflow: hidden; display: flex; flex-direction: column;
+  transition: box-shadow 0.25s, transform 0.25s;
+}
+.product-card:hover {
+  box-shadow: 0 14px 44px rgba(14,60,28,0.14);
+  transform: translateY(-4px);
+}
+.product-img-wrap {
+  aspect-ratio: 4/3;
+  background: linear-gradient(135deg, #0a1a0f, #0f2614);
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+}
+.product-badge {
+  position: absolute; top: 12px; left: 12px;
+  background: var(--steel); color: white;
+  font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 2px;
+}
+.product-badge.hot { background: #b34a00; }
+.product-badge.new { background: var(--green); }
+
+.product-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+.product-category {
+  font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--green); margin-bottom: 6px;
+}
+.product-name {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 700; color: var(--steel);
+  line-height: 1.15; margin-bottom: 14px; text-transform: uppercase;
+}
+.product-specs {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; margin-bottom: 18px;
+}
+.spec-key { font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #8ab09a; }
+.spec-val { font-size: 13px; font-weight: 500; color: var(--slate); }
+.product-desc { font-size: 13px; color: #5a7a65; line-height: 1.65; margin-bottom: 18px; }
+.product-actions { display: flex; gap: 8px; margin-top: auto; }
+.btn-enq {
+  flex:1; padding: 10px 0; border-radius: 4px;
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  background: white; color: var(--steel); border: 1.5px solid #C0D8C8;
+  cursor: pointer; text-align: center; text-decoration: none; display: block;
+  transition: all 0.2s;
+}
+.btn-enq:hover { border-color: var(--green); color: var(--green); }
+.btn-det {
+  flex:1; padding: 10px 0; border-radius: 4px;
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  background: var(--green); color: white; border: 1.5px solid var(--green);
+  cursor: pointer; text-align: center; text-decoration: none; display: block;
+  transition: all 0.2s;
+}
+.btn-det:hover { background: var(--green-dk); border-color: var(--green-dk); }
+
+/* ── WIDE PRODUCT (2-col span) ── */
+.product-card.wide { grid-column: span 2; display: grid; grid-template-columns: 1fr 1fr; }
+.product-card.wide .product-img-wrap { aspect-ratio: unset; min-height: 280px; }
+
+/* ── APPLICATION TILES ── */
+.app-grid {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 16px;
+}
+.app-tile {
+  background: var(--steel); border-radius: 8px; overflow: hidden;
+  padding: 28px 22px; position: relative;
+  border: 1px solid rgba(110,232,154,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.app-tile:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.app-tile::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: var(--green);
+}
+.app-icon {
+  width: 50px; height: 50px; margin-bottom: 16px;
+  background: rgba(30,122,58,0.15); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+}
+.app-icon svg { width: 26px; height: 26px; fill: #6ee89a; }
+.app-title {
+  font-family: var(--font-display);
+  font-size: 18px; font-weight: 700; text-transform: uppercase;
+  color: white; margin-bottom: 8px;
+}
+.app-desc { font-size: 12px; color: var(--silver); line-height: 1.65; }
+
+/* ── WHY GRID ── */
+.why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+.why-card {
+  padding: 30px; border: 1px solid #D4E8DB; border-radius: 8px;
+  position: relative; overflow: hidden; background: white;
+  transition: box-shadow 0.2s;
+}
+.why-card:hover { box-shadow: 0 8px 28px rgba(14,60,28,0.1); }
+.why-card::before {
+  content: ''; position: absolute; top: 0; left: 0;
+  width: 4px; height: 100%; background: var(--green);
+}
+.why-icon {
+  width: 46px; height: 46px; background: rgba(30,122,58,0.08); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
+}
+.why-icon svg { width: 24px; height: 24px; fill: var(--green); }
+.why-title {
+  font-family: var(--font-display);
+  font-size: 20px; font-weight: 700; color: var(--steel);
+  text-transform: uppercase; margin-bottom: 10px;
+}
+.why-desc { font-size: 13px; color: #5a7a65; line-height: 1.7; }
+
+/* ── CONTACT STRIP ── */
+.contact-strip {
+  background: linear-gradient(135deg, var(--steel) 0%, #0f2018 100%);
+  padding: 72px 80px;
+  display: grid; grid-template-columns: 1fr auto;
+  align-items: center; gap: 40px;
+  position: relative; overflow: hidden;
+}
+.contact-strip::after {
+  content: '';
+  position: absolute; right: -80px; top: -80px;
+  width: 400px; height: 400px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(30,122,58,0.14) 0%, transparent 70%);
+  pointer-events: none;
+}
+.contact-strip h2 {
+  font-family: var(--font-display);
+  font-size: 44px; font-weight: 800; color: white;
+  text-transform: uppercase; line-height: 1.1;
+}
+.contact-strip h2 span { color: #6ee89a; }
+.contact-strip p { font-size: 15px; color: var(--silver); margin-top: 12px; max-width: 480px; }
+.contact-actions { display: flex; gap: 14px; align-items: center; flex-shrink: 0; }
+
+/* ── FOOTER ── */
+footer { background: #080f0b; padding: 52px 80px 32px; }
+.footer-top {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px; margin-bottom: 40px;
+}
+.footer-brand p { font-size: 13px; color: var(--silver); line-height: 1.7; margin-top: 14px; max-width: 280px; }
+.footer-col h4 {
+  font-family: var(--font-display);
+  font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  color: white; margin-bottom: 18px;
+}
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 10px; }
+.footer-col ul li a { font-size: 13px; color: var(--silver); text-decoration: none; transition: color 0.2s; }
+.footer-col ul li a:hover { color: #6ee89a; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding-top: 24px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.footer-copy { font-size: 12px; color: #3a5040; }
+.footer-badges { display: flex; gap: 10px; }
+.footer-badge {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 4px; padding: 5px 12px;
+  font-size: 11px; color: var(--silver); font-weight: 500;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1100px) {
+  .products-grid { grid-template-columns: repeat(2,1fr); }
+  .product-card.wide { grid-column: auto; grid-template-columns: 1fr; }
+  .how-grid { grid-template-columns: repeat(2,1fr); }
+  .how-step { border-bottom: 1px solid #D4E8DB; }
+  .app-grid { grid-template-columns: repeat(2,1fr); }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  nav { padding: 0 20px; }
+  .nav-links { display: none; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-content { padding: 60px 24px 40px; }
+  .hero h1 { font-size: 52px; }
+  .hero-visual { display: none; }
+  .stats-strip { grid-template-columns: repeat(2,1fr); }
+  .section { padding: 56px 24px; }
+  .products-grid { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .app-grid { grid-template-columns: 1fr; }
+  .how-grid { grid-template-columns: 1fr; }
+  .contact-strip { grid-template-columns: 1fr; padding: 44px 24px; }
+  .contact-actions { flex-direction: column; width: 100%; }
+  .contact-actions a { text-align: center; }
+  footer { padding: 40px 24px 24px; }
+  .footer-top { grid-template-columns: 1fr; gap: 28px; }
+  .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav>
+  <a class="nav-logo" href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#">
+    <div class="nav-logo-icon">
+      <!-- Fog / mist icon -->
+      <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 2.5-1.3 4.7-3.3 6H8.3A7 7 0 015 9a7 7 0 017-7zM3 17h18v2H3v-2zm2 3h14v2H5v-2z"></path></svg>
+    </div>
+    <div>
+      <div class="logo-text-main">IndiFog <span>ENGINEERING</span></div>
+      <div class="logo-text-sub">Pest Control Division</div>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#products">Products</a>
+    <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#how">How It Works</a>
+    <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#applications">Applications</a>
+    <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#about">About</a>
+    <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact">Contact</a>
+  </div>
+  <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="nav-cta">Get a Quote</a>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-fog"></div>
+  <!-- Fog particles -->
+  <div class="fog-particle" style="width:120px;height:120px;left:55%;top:50%;--dx:60px;--dy:-80px;animation-duration:4s;animation-delay:0s;"></div>
+  <div class="fog-particle" style="width:80px;height:80px;left:62%;top:55%;--dx:30px;--dy:-60px;animation-duration:3.5s;animation-delay:1s;"></div>
+  <div class="fog-particle" style="width:100px;height:100px;left:58%;top:60%;--dx:80px;--dy:-90px;animation-duration:4.5s;animation-delay:2s;"></div>
+  <div class="fog-particle" style="width:60px;height:60px;left:70%;top:45%;--dx:20px;--dy:-50px;animation-duration:3s;animation-delay:0.5s;"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Professional Pest Control Equipment</div>
+    <h1>FOGGING<br>MACHINES<br><em>THAT WORK</em></h1>
+    <p class="hero-tagline">Industrial-grade thermal &amp; ULV fogging machines for mosquito control, disinfection &amp; vector management. Trusted by municipalities, farms and hotels across 20+ countries.</p>
+    <div class="hero-actions">
+      <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#products" class="btn-primary">Browse Machines</a>
+      <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-outline">Request a Demo</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-card" style="border-radius: 4px;">
+      <div class="hero-card-header">
+        <span>Featured Model</span>
+        <span class="hero-card-badge">Bestseller</span>
+      </div>
+      <div class="hero-card-img">
+        <!-- Fogging machine SVG illustration -->
+        <svg viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg" style="width:300px">
+          <!-- Tank body -->
+          <ellipse cx="130" cy="120" rx="55" ry="65" fill="#0d2010" stroke="#1e5a28" stroke-width="2"></ellipse>
+          <rect x="76" y="100" width="108" height="60" fill="#0d2010"></rect>
+          <ellipse cx="130" cy="160" rx="55" ry="22" fill="#0a1a0c" stroke="#1e5a28" stroke-width="1.5"></ellipse>
+          <!-- Tank cap top -->
+          <ellipse cx="130" cy="100" rx="55" ry="22" fill="#122a18" stroke="#1e5a28" stroke-width="1.5"></ellipse>
+          <ellipse cx="130" cy="96" rx="20" ry="8" fill="#1e5a28"></ellipse>
+          <!-- Label band -->
+          <rect x="76" y="120" width="108" height="16" fill="#1a4a22" opacity="0.6"></rect>
+          <text x="130" y="131" font-size="8" fill="#6ee89a" font-family="monospace" text-anchor="middle" font-weight="bold">IndiFog FOG PRO</text>
+          <!-- Pump handle -->
+          <rect x="184" y="108" width="14" height="50" rx="5" fill="#1e4a28" stroke="#2a6a38" stroke-width="1.5"></rect>
+          <rect x="180" y="105" width="22" height="10" rx="3" fill="#2a6a38"></rect>
+          <!-- Nozzle pipe -->
+          <rect x="184" y="155" width="100" height="10" rx="5" fill="#1e4a28" stroke="#2a6a38" stroke-width="1"></rect>
+          <rect x="282" y="148" width="10" height="24" rx="3" fill="#2a6a38"></rect>
+          <!-- Nozzle tip -->
+          <polygon points="292,148 292,172 308,160" fill="#1e7a3a"></polygon>
+          <!-- Fog particles coming out -->
+          <circle cx="318" cy="152" r="8" fill="none" stroke="rgba(110,232,154,0.4)" stroke-width="1.5">
+            <animate attributeName="r" values="4;14" dur="2s" repeatCount="indefinite"></animate>
+            <animate attributeName="opacity" values="0.7;0" dur="2s" repeatCount="indefinite"></animate>
+          </circle>
+          <circle cx="326" cy="145" r="6" fill="none" stroke="rgba(110,232,154,0.3)" stroke-width="1">
+            <animate attributeName="r" values="3;12" dur="2.4s" begin="0.4s" repeatCount="indefinite"></animate>
+            <animate attributeName="opacity" values="0.6;0" dur="2.4s" begin="0.4s" repeatCount="indefinite"></animate>
+          </circle>
+          <circle cx="322" cy="158" r="5" fill="none" stroke="rgba(110,232,154,0.35)" stroke-width="1">
+            <animate attributeName="r" values="2;10" dur="1.8s" begin="0.8s" repeatCount="indefinite"></animate>
+            <animate attributeName="opacity" values="0.5;0" dur="1.8s" begin="0.8s" repeatCount="indefinite"></animate>
+          </circle>
+          <!-- Shoulder strap -->
+          <path d="M76 108 Q50 90 60 60 Q65 40 90 45" fill="none" stroke="#1e4a28" stroke-width="5" stroke-linecap="round"></path>
+          <!-- Gauge -->
+          <circle cx="104" cy="140" r="12" fill="#0a1a0c" stroke="#1e5a28" stroke-width="1.5"></circle>
+          <circle cx="104" cy="140" r="8" fill="#0f2810"></circle>
+          <line x1="104" y1="140" x2="104" y2="133" stroke="#6ee89a" stroke-width="1.5" stroke-linecap="round">
+            <animatetransform attributeName="transform" type="rotate" from="0 104 140" to="180 104 140" dur="4s" repeatCount="indefinite"></animatetransform>
+          </line>
+          <!-- Status light -->
+          <circle cx="155" cy="108" r="5" fill="#4ae87a">
+            <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"></animate>
+          </circle>
+        </svg>
+      </div>
+      <div class="hero-card-stats">
+        <div class="hstat"><span class="hstat-val">8L</span><span class="hstat-lbl">Tank</span></div>
+        <div class="hstat"><span class="hstat-val">ULV</span><span class="hstat-lbl">Type</span></div>
+        <div class="hstat"><span class="hstat-val">400m²</span><span class="hstat-lbl">Coverage</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS STRIP ══ -->
+<div class="stats-strip">
+  <div class="stat-item">
+    <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"></path></svg></div>
+    <div><div class="stat-num">30+</div><div class="stat-label">Years Manufacturing</div></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21h2.3L8 17h2l3-4h2l1.9 3H20L17 8z"></path></svg></div>
+    <div><div class="stat-num">1000+</div><div class="stat-label">Units Deployed</div></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg></div>
+    <div><div class="stat-num">20+</div><div class="stat-label">Countries Served</div></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"></path></svg></div>
+    <div><div class="stat-num">ISO</div><div class="stat-label">Certified Quality</div></div>
+  </div>
+</div>
+
+<!-- ══ HOW IT WORKS ══ -->
+<section class="section section-alt" id="how" style="padding: 84px 80px;">
+  <div class="section-header">
+    <div class="section-eyebrow">The Technology</div>
+    <div class="section-title">How <span>Fogging Works</span></div>
+    <div class="section-line"></div>
+    <p class="section-desc">Our machines convert liquid insecticide or disinfectant into ultra-fine droplets that penetrate hidden resting sites — killing mosquitoes and other vectors on contact.</p>
+  </div>
+  <div class="how-grid">
+    <div class="how-step" style="border-radius: 4px;">
+      <div class="step-num">1</div>
+      <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"></path></svg></div>
+      <div class="step-title">Load the Tank</div>
+      <div class="step-desc">Fill the corrosion-resistant tank with the approved insecticide concentrate or disinfectant solution. Tanks range from 6L to 15L depending on the model.</div>
+    </div>
+    <div class="how-step" style="border-radius: 4px;">
+      <div class="step-num">2</div>
+      <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M13 3h-2v10h2V3zm4.83 2.17l-1.42 1.42C17.99 7.86 19 9.81 19 12c0 3.87-3.13 7-7 7s-7-3.13-7-7c0-2.19 1.01-4.14 2.58-5.42L6.17 5.17C4.23 6.82 3 9.26 3 12c0 4.97 4.03 9 9 9s9-4.03 9-9c0-2.74-1.23-5.18-3.17-6.83z"></path></svg></div>
+      <div class="step-title">Ignite / Power On</div>
+      <div class="step-desc">Thermal foggers use a combustion chamber to heat and vaporise the solution. ULV (cold foggers) use an electric motor-driven air stream — no heat required.</div>
+    </div>
+    <div class="how-step" style="border-radius: 4px;">
+      <div class="step-num">3</div>
+      <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 2.5-1.3 4.7-3.3 6H8.3A7 7 0 015 9a7 7 0 017-7zM3 17h18v2H3v-2zm2 3h14v2H5v-2z"></path></svg></div>
+      <div class="step-title">Deploy the Fog</div>
+      <div class="step-desc">Ultra-fine droplets (5–50 microns) are released in a dense cloud that drifts into vegetation, drains, and enclosed spaces — reaching mosquitoes hiding from view.</div>
+    </div>
+    <div class="how-step" style="border-radius: 4px;">
+      <div class="step-num">4</div>
+      <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"></path></svg></div>
+      <div class="step-title">Rapid Knockdown</div>
+      <div class="step-desc">Contact with insecticide droplets causes immediate knockdown of adult mosquitoes and flying insects across the treated area, with residual protection lasting days.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRODUCTS ══ -->
+<section class="section" id="products" style="padding: 84px 80px;">
+  <div class="section-header">
+    <div class="section-eyebrow">Our Range</div>
+    <div class="section-title">Fogging Machine <span>Models</span></div>
+    <div class="section-line"></div>
+    <p class="section-desc">From backpack hand-held foggers to vehicle-mounted mist blowers — choose the right machine for your application and scale.</p>
+  </div>
+
+  <div class="products-grid">
+
+    <!-- WIDE CARD: Flagship -->
+    <div class="product-card wide" style="border-radius: 4px;">
+      <div class="product-img-wrap">
+        <svg viewBox="0 0 300 240" xmlns="http://www.w3.org/2000/svg" style="width:260px">
+          <!-- Tank body -->
+          <ellipse cx="110" cy="120" rx="60" ry="70" fill="#0d2010" stroke="#1e5a28" stroke-width="2"></ellipse>
+          <rect x="51" y="98" width="118" height="65" fill="#0d2010"></rect>
+          <ellipse cx="110" cy="163" rx="60" ry="24" fill="#0a1a0c" stroke="#1e5a28" stroke-width="1.5"></ellipse>
+          <ellipse cx="110" cy="98" rx="60" ry="24" fill="#132a18" stroke="#1e5a28" stroke-width="1.5"></ellipse>
+          <ellipse cx="110" cy="93" rx="22" ry="9" fill="#1e5a28"></ellipse>
+          <rect x="51" y="118" width="118" height="18" fill="#1e4a22" opacity="0.7"></rect>
+          <text x="110" y="130" font-size="8" fill="#6ee89a" font-family="monospace" text-anchor="middle" font-weight="bold">IndiFog FOG PRO-15</text>
+          <!-- Pump -->
+          <rect x="170" y="105" width="16" height="56" rx="6" fill="#1e4a28" stroke="#2a6a38" stroke-width="1.5"></rect>
+          <rect x="165" y="102" width="26" height="11" rx="3" fill="#2a6a38"></rect>
+          <!-- Nozzle -->
+          <rect x="184" y="158" width="80" height="11" rx="5" fill="#1e4a28" stroke="#2a6a38"></rect>
+          <rect x="261" y="150" width="12" height="28" rx="3" fill="#2a6a38"></rect>
+          <polygon points="273,150 273,178 292,164" fill="#1e7a3a"></polygon>
+          <!-- Fog animated -->
+          <circle cx="300" cy="156" r="10" fill="none" stroke="rgba(110,232,154,0.5)" stroke-width="1.5"><animate attributeName="r" values="5;18" dur="2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"></animate></circle>
+          <circle cx="308" cy="148" r="7" fill="none" stroke="rgba(110,232,154,0.35)" stroke-width="1"><animate attributeName="r" values="3;14" dur="2.5s" begin="0.5s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.6;0" dur="2.5s" begin="0.5s" repeatCount="indefinite"></animate></circle>
+          <!-- Shoulder strap -->
+          <path d="M52 106 Q30 88 40 58 Q46 38 72 42" fill="none" stroke="#1e4a28" stroke-width="5" stroke-linecap="round"></path>
+          <!-- Gauge -->
+          <circle cx="88" cy="140" r="13" fill="#0a1a0c" stroke="#1e5a28" stroke-width="1.5"></circle>
+          <circle cx="88" cy="140" r="9" fill="#0f2810"></circle>
+          <line x1="88" y1="140" x2="88" y2="132" stroke="#6ee89a" stroke-width="1.5"><animatetransform attributeName="transform" type="rotate" from="0 88 140" to="180 88 140" dur="5s" repeatCount="indefinite"></animatetransform></line>
+          <!-- Strap -->
+          <circle cx="155" cy="105" r="5" fill="#4ae87a"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"></animate></circle>
+        </svg>
+        <div class="product-badge new">Bestseller</div>
+      </div>
+      <div class="product-body">
+        <div class="product-category">Thermal Fogger — Backpack</div>
+        <div class="product-name">Faith Fog Pro-15 Thermal Fogger</div>
+        <div class="product-desc">Our flagship backpack thermal fogger with a 15-litre stainless steel tank. Generates a dense hot fog ideal for outdoor mosquito control across large parks, farmlands, and residential estates.</div>
+        <div class="product-specs">
+          <div><span class="spec-key">Tank Capacity</span><span class="spec-val">15 Litres</span></div>
+          <div><span class="spec-key">Droplet Size</span><span class="spec-val">10 – 50 µm</span></div>
+          <div><span class="spec-key">Output Rate</span><span class="spec-val">Up to 40 L/hr</span></div>
+          <div><span class="spec-key">Fuel Type</span><span class="spec-val">Petrol / Diesel</span></div>
+          <div><span class="spec-key">Weight (empty)</span><span class="spec-val">7.8 kg</span></div>
+          <div><span class="spec-key">Coverage</span><span class="spec-val">Up to 1000 m²/min</span></div>
+        </div>
+        <div class="product-actions">
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-enq">Send Enquiry</a>
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-det">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="product-card" style="border-radius: 4px;">
+      <div class="product-img-wrap" style="background:linear-gradient(135deg,#0a1208,#0f2010)">
+        <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" style="width:160px;opacity:0.9">
+          <!-- Handheld ULV fogger -->
+          <rect x="50" y="60" width="100" height="80" rx="10" fill="#0d2010" stroke="#1e5a28" stroke-width="2"></rect>
+          <rect x="50" y="60" width="100" height="6" rx="3" fill="#1e7a3a"></rect>
+          <rect x="62" y="74" width="50" height="30" rx="4" fill="#0a1a0c" stroke="#1e5a28"></rect>
+          <text x="87" y="93" font-size="7" fill="#6ee89a" font-family="monospace" text-anchor="middle">ULV-6</text>
+          <!-- Handle -->
+          <rect x="86" y="138" width="28" height="32" rx="8" fill="#1e4a28" stroke="#2a6a38" stroke-width="1.5"></rect>
+          <rect x="82" y="134" width="36" height="8" rx="3" fill="#2a6a38"></rect>
+          <!-- Nozzle -->
+          <rect x="148" y="85" width="40" height="10" rx="5" fill="#1e4a28"></rect>
+          <polygon points="188,82 188,98 200,90" fill="#1e7a3a"></polygon>
+          <circle cx="205" cy="90" r="8" fill="none" stroke="rgba(110,232,154,0.5)" stroke-width="1.5"><animate attributeName="r" values="4;14" dur="1.8s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"></animate></circle>
+          <!-- Battery indicator -->
+          <rect x="120" y="78" width="20" height="10" rx="2" fill="#1e5a28" stroke="#2a6a38"></rect>
+          <rect x="122" y="80" width="14" height="6" rx="1" fill="#6ee89a" opacity="0.8"></rect>
+        </svg>
+        <div class="product-badge">Hand-held ULV</div>
+      </div>
+      <div class="product-body">
+        <div class="product-category">ULV Cold Fogger</div>
+        <div class="product-name">FEW ULV-6 Electric Cold Fogger</div>
+        <div class="product-desc">Battery-powered cold fogger for indoor spaces. Silent motor, no combustion — safe to use in hospitals, hotels, and food processing areas.</div>
+        <div class="product-specs">
+          <div><span class="spec-key">Tank</span><span class="spec-val">6 Litres</span></div>
+          <div><span class="spec-key">Power</span><span class="spec-val">1200W Electric</span></div>
+          <div><span class="spec-key">Droplet</span><span class="spec-val">5 – 30 µm</span></div>
+          <div><span class="spec-key">Flow Rate</span><span class="spec-val">10 – 15 L/hr</span></div>
+        </div>
+        <div class="product-actions">
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-enq">Enquire</a>
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-det">Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="product-card" style="border-radius: 4px;">
+      <div class="product-img-wrap" style="background:linear-gradient(135deg,#0a100a,#081508)">
+        <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" style="width:160px;opacity:0.9">
+          <!-- Pulse fogger -->
+          <rect x="30" y="50" width="140" height="90" rx="8" fill="#0d2010" stroke="#1e5a28" stroke-width="2"></rect>
+          <rect x="30" y="50" width="140" height="5" fill="#1e7a3a"></rect>
+          <!-- Engine block -->
+          <rect x="40" y="65" width="50" height="45" rx="4" fill="#0a1a0c" stroke="#1e5a28"></rect>
+          <circle cx="65" cy="78" r="10" fill="#1e5a28" stroke="#2a6a38"></circle>
+          <circle cx="65" cy="78" r="5" fill="#6ee89a" opacity="0.6"></circle>
+          <!-- Pipe -->
+          <rect x="165" y="80" width="30" height="12" rx="5" fill="#1e4a28"></rect>
+          <polygon points="195,77 195,95 210,86" fill="#1e7a3a"></polygon>
+          <circle cx="215" cy="86" r="9" fill="none" stroke="rgba(110,232,154,0.5)" stroke-width="1.5"><animate attributeName="r" values="4;16" dur="2.2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0" dur="2.2s" repeatCount="indefinite"></animate></circle>
+          <!-- Fuel tank bottom -->
+          <rect x="40" y="138" width="120" height="18" rx="5" fill="#1e4a28" stroke="#2a6a38"></rect>
+          <text x="100" y="150" font-size="7" fill="#6ee89a" font-family="monospace" text-anchor="middle">PULSE-JET ENGINE</text>
+          <!-- Controls -->
+          <circle cx="110" cy="75" r="6" fill="#1e5a28" stroke="#2a6a38"></circle><circle cx="128" cy="75" r="6" fill="#C8202A" opacity="0.7"></circle>
+          <rect x="100" y="88" width="56" height="16" rx="3" fill="#0a1a0c" stroke="#1e5a28"></rect>
+        </svg>
+        <div class="product-badge hot">Heavy Duty</div>
+      </div>
+      <div class="product-body">
+        <div class="product-category">Pulse-Jet Thermal Fogger</div>
+        <div class="product-name">FEW PJ-3000 Pulse-Jet Fogger</div>
+        <div class="product-desc">Self-sustained pulse-jet engine fogger — no external power needed. Ideal for large outdoor areas like paddy fields, plantations and municipal zones.</div>
+        <div class="product-specs">
+          <div><span class="spec-key">Tank</span><span class="spec-val">3 Litres</span></div>
+          <div><span class="spec-key">Engine</span><span class="spec-val">Pulse-Jet, Petrol</span></div>
+          <div><span class="spec-key">Reach</span><span class="spec-val">Up to 12 metres</span></div>
+          <div><span class="spec-key">Coverage</span><span class="spec-val">600 m²/min</span></div>
+        </div>
+        <div class="product-actions">
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-enq">Enquire</a>
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-det">Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="product-card" style="border-radius: 4px;">
+      <div class="product-img-wrap" style="background:linear-gradient(135deg,#080e08,#0a1a0c)">
+        <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" style="width:160px;opacity:0.9">
+          <!-- Knapsack sprayer fogger -->
+          <rect x="55" y="35" width="90" height="110" rx="8" fill="#0d2010" stroke="#1e5a28" stroke-width="2"></rect>
+          <rect x="55" y="35" width="90" height="5" fill="#1e7a3a"></rect>
+          <!-- Straps -->
+          <rect x="50" y="50" width="8" height="80" rx="4" fill="#1e4a28"></rect>
+          <rect x="142" y="50" width="8" height="80" rx="4" fill="#1e4a28"></rect>
+          <path d="M50 65 Q30 80 35 100 Q38 116 50 118" fill="none" stroke="#1e4a28" stroke-width="6" stroke-linecap="round"></path>
+          <!-- Tank label -->
+          <rect x="64" y="55" width="72" height="40" rx="4" fill="#0a1a0c" stroke="#1e5a28"></rect>
+          <text x="100" y="70" font-size="7" fill="#6ee89a" font-family="monospace" text-anchor="middle">FEW KNAPSACK</text>
+          <text x="100" y="82" font-size="7" fill="#6ee89a" font-family="monospace" text-anchor="middle">10L ULV</text>
+          <!-- Nozzle pipe -->
+          <rect x="100" y="142" width="70" height="8" rx="4" fill="#1e4a28"></rect>
+          <polygon points="170,140 170,152 182,146" fill="#1e7a3a"></polygon>
+          <circle cx="187" cy="146" r="7" fill="none" stroke="rgba(110,232,154,0.5)" stroke-width="1.5"><animate attributeName="r" values="3;12" dur="2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"></animate></circle>
+          <!-- Status -->
+          <circle cx="142" cy="46" r="4" fill="#4ae87a"><animate attributeName="opacity" values="1;0.2;1" dur="1.3s" repeatCount="indefinite"></animate></circle>
+        </svg>
+        <div class="product-badge">Knapsack</div>
+      </div>
+      <div class="product-body">
+        <div class="product-category">Knapsack ULV Fogger</div>
+        <div class="product-name">FEW-KS10 Knapsack Mist Blower</div>
+        <div class="product-desc">Comfortable back-mounted cold fogger with 10-litre tank. Used by municipalities and vector control teams for systematic neighbourhood spraying campaigns.</div>
+        <div class="product-specs">
+          <div><span class="spec-key">Tank</span><span class="spec-val">10 Litres</span></div>
+          <div><span class="spec-key">Motor</span><span class="spec-val">Electric, Brushless</span></div>
+          <div><span class="spec-key">Droplet</span><span class="spec-val">8 – 40 µm</span></div>
+          <div><span class="spec-key">Battery</span><span class="spec-val">12V / 7Ah</span></div>
+        </div>
+        <div class="product-actions">
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-enq">Enquire</a>
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-det">Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="product-card" style="border-radius: 4px;">
+      <div class="product-img-wrap" style="background:linear-gradient(135deg,#06100a,#0c1a10)">
+        <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" style="width:165px;opacity:0.9">
+          <!-- Vehicle mounted fogger representation -->
+          <rect x="20" y="90" width="160" height="60" rx="6" fill="#0d2010" stroke="#1e5a28" stroke-width="1.5"></rect>
+          <!-- Wheels -->
+          <circle cx="50" cy="155" r="18" fill="#0a1508" stroke="#1e5a28" stroke-width="2"></circle>
+          <circle cx="50" cy="155" r="8" fill="#1e5a28"></circle>
+          <circle cx="150" cy="155" r="18" fill="#0a1508" stroke="#1e5a28" stroke-width="2"></circle>
+          <circle cx="150" cy="155" r="8" fill="#1e5a28"></circle>
+          <!-- Tank on vehicle -->
+          <ellipse cx="100" cy="80" rx="42" ry="32" fill="#0d2010" stroke="#1e5a28" stroke-width="1.5"></ellipse>
+          <text x="100" y="84" font-size="7" fill="#6ee89a" font-family="monospace" text-anchor="middle">VEHICLE FOG-50</text>
+          <!-- Blower nozzle -->
+          <rect x="160" y="72" width="35" height="16" rx="4" fill="#1e4a28"></rect>
+          <polygon points="195,68 195,92 210,80" fill="#1e7a3a"></polygon>
+          <circle cx="215" cy="80" r="10" fill="none" stroke="rgba(110,232,154,0.5)" stroke-width="1.5"><animate attributeName="r" values="5;18" dur="2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"></animate></circle>
+          <circle cx="220" cy="73" r="7" fill="none" stroke="rgba(110,232,154,0.35)" stroke-width="1"><animate attributeName="r" values="3;13" dur="2.5s" begin="0.5s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.6;0" dur="2.5s" begin="0.5s" repeatCount="indefinite"></animate></circle>
+          <!-- Cabin hint -->
+          <rect x="20" y="60" width="60" height="34" rx="4" fill="#0a1508" stroke="#1e5a28" stroke-width="1"></rect>
+          <rect x="24" y="64" width="52" height="22" rx="2" fill="#0d2010"></rect>
+        </svg>
+        <div class="product-badge new">Vehicle Mount</div>
+      </div>
+      <div class="product-body">
+        <div class="product-category">Vehicle-Mounted Fogger</div>
+        <div class="product-name">FEW Vehicle Fog-50 Mist Blower</div>
+        <div class="product-desc">50-litre truck-mounted thermal fogger system for large-scale vector control. Powers through entire villages or industrial campuses in a single pass.</div>
+        <div class="product-specs">
+          <div><span class="spec-key">Tank</span><span class="spec-val">50 Litres</span></div>
+          <div><span class="spec-key">Coverage</span><span class="spec-val">5000+ m²/min</span></div>
+          <div><span class="spec-key">Coverage</span><span class="spec-val">5000+ m²/min</span></div>
+          <div><span class="spec-key">Reach</span><span class="spec-val">Up to 30 metres</span></div>
+        </div>
+        <div class="product-actions">
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-enq">Enquire</a>
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-det">Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="product-card" style="border-radius: 4px;">
+      <div class="product-img-wrap" style="background:linear-gradient(135deg,#080e06,#0c1a0a)">
+        <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" style="width:155px;opacity:0.9">
+          <!-- Disinfectant sprayer / atomiser -->
+          <rect x="60" y="50" width="80" height="100" rx="10" fill="#0d2010" stroke="#1e5a28" stroke-width="2"></rect>
+          <rect x="60" y="50" width="80" height="5" fill="#1e7a3a"></rect>
+          <!-- Nozzle ring at top -->
+          <ellipse cx="100" cy="50" rx="40" ry="10" fill="#132a18" stroke="#1e5a28" stroke-width="1"></ellipse>
+          <ellipse cx="100" cy="46" rx="16" ry="6" fill="#1e5a28"></ellipse>
+          <!-- Multi-directional fog from top nozzles -->
+          <circle cx="100" cy="30" r="12" fill="none" stroke="rgba(110,232,154,0.45)" stroke-width="1.5"><animate attributeName="r" values="6;20" dur="2s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"></animate></circle>
+          <circle cx="80" cy="36" r="8" fill="none" stroke="rgba(110,232,154,0.3)" stroke-width="1"><animate attributeName="r" values="4;14" dur="2.3s" begin="0.3s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.6;0" dur="2.3s" begin="0.3s" repeatCount="indefinite"></animate></circle>
+          <circle cx="120" cy="36" r="8" fill="none" stroke="rgba(110,232,154,0.3)" stroke-width="1"><animate attributeName="r" values="4;14" dur="2.1s" begin="0.6s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.6;0" dur="2.1s" begin="0.6s" repeatCount="indefinite"></animate></circle>
+          <!-- Body label -->
+          <rect x="68" y="70" width="64" height="36" rx="4" fill="#0a1a0c" stroke="#1e5a28"></rect>
+          <text x="100" y="85" font-size="7" fill="#6ee89a" font-family="monospace" text-anchor="middle">ATOMISER</text>
+          <text x="100" y="97" font-size="7" fill="#6ee89a" font-family="monospace" text-anchor="middle">DISINFECT-8</text>
+          <!-- Wheels at base -->
+          <rect x="70" y="148" width="60" height="8" rx="3" fill="#1e4a28"></rect>
+          <circle cx="78" cy="156" r="7" fill="#0d2010" stroke="#1e5a28" stroke-width="1.5"></circle>
+          <circle cx="122" cy="156" r="7" fill="#0d2010" stroke="#1e5a28" stroke-width="1.5"></circle>
+        </svg>
+        <div class="product-badge">Atomiser</div>
+      </div>
+      <div class="product-body">
+        <div class="product-category">Disinfection Atomiser</div>
+        <div class="product-name">FEW Disinfect-8 ULV Atomiser</div>
+        <div class="product-desc">360° rotating nozzle head atomiser for indoor disinfection. Widely used in hospitals, schools, meat processing plants, and cold storage facilities.</div>
+        <div class="product-specs">
+          <div><span class="spec-key">Tank</span><span class="spec-val">8 Litres</span></div>
+          <div><span class="spec-key">Power</span><span class="spec-val">1500W / 220V</span></div>
+          <div><span class="spec-key">Droplet</span><span class="spec-val">1 – 20 µm</span></div>
+          <div><span class="spec-key">Coverage</span><span class="spec-val">300 m³/hr</span></div>
+        </div>
+        <div class="product-actions">
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-enq">Enquire</a>
+          <a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#contact" class="btn-det">Details</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ APPLICATIONS ══ -->
+<section class="section section-alt" id="applications" style="padding: 84px 80px;">
+  <div class="section-header">
+    <div class="section-eyebrow">Where We're Used</div>
+    <div class="section-title">Fogging <span>Applications</span></div>
+    <div class="section-line"></div>
+    <p class="section-desc">IndiFog Engineering fogging machines are deployed by governments, hotels, hospitals, farms, and event companies for complete vector and pathogen control.</p>
+  </div>
+  <div class="app-grid">
+    <div class="app-tile" style="border-radius: 4px;">
+      <div class="app-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg></div>
+      <div class="app-title">Municipal Vector Control</div>
+      <div class="app-desc">City corporations and health departments use our vehicle-mounted foggers for systematic mosquito control in residential areas, drains, and parks.</div>
+    </div>
+    <div class="app-tile" style="border-radius: 4px;">
+      <div class="app-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 14 12 14s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"></path></svg></div>
+      <div class="app-title">Hospitals &amp; Clinics</div>
+      <div class="app-desc">Our electric atomisers provide silent, residue-free disinfection for wards, OTs, and corridors — eliminating airborne pathogens and disease vectors.</div>
+    </div>
+    <div class="app-tile" style="border-radius: 4px;">
+      <div class="app-icon"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21h2.3L8 17h2l3-4h2l1.9 3H20L17 8z"></path></svg></div>
+      <div class="app-title">Agriculture &amp; Farms</div>
+      <div class="app-desc">Protect poultry farms, greenhouses, and paddy fields from vector-borne diseases and crop pests. Our foggers deliver pesticide deep into dense vegetation.</div>
+    </div>
+    <div class="app-tile" style="border-radius: 4px;">
+      <div class="app-icon"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z"></path></svg></div>
+      <div class="app-title">Hotels &amp; Resorts</div>
+      <div class="app-desc">Outdoor grounds, swimming pool surrounds, and garden areas fogged nightly to ensure guests enjoy a bite-free stay. Odourless formulations available.</div>
+    </div>
+    <div class="app-tile" style="border-radius: 4px;">
+      <div class="app-icon"><svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"></path></svg></div>
+      <div class="app-title">Schools &amp; Colleges</div>
+      <div class="app-desc">Fogging of classrooms, corridors, and sports grounds during vacations and after school hours protects students from dengue and malaria vectors.</div>
+    </div>
+    <div class="app-tile" style="border-radius: 4px;">
+      <div class="app-icon"><svg viewBox="0 0 24 24"><path d="M2.5 19h19v2h-19zm19.57-9.36c-.21-.8-1.04-1.28-1.84-1.06L14.92 10l-6.9-6.43-1.93.51 4.14 7.17-4.97 1.33-1.97-1.54-1.45.39 2.59 4.49L21 11.49c.81-.23 1.28-1.05 1.07-1.85z"></path></svg></div>
+      <div class="app-title">Events &amp; Stadiums</div>
+      <div class="app-desc">Pre-event fogging of open-air venues, wedding lawns, and stadiums ensures spectators and guests are protected without disrupting the venue setup.</div>
+    </div>
+    <div class="app-tile" style="border-radius: 4px;">
+      <div class="app-icon"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"></path></svg></div>
+      <div class="app-title">Warehouses &amp; Industry</div>
+      <div class="app-desc">Eliminate stored-product pests and fly infestations in food warehouses, logistics centres, and manufacturing plants with our power foggers.</div>
+    </div>
+    <div class="app-tile" style="border-radius: 4px;">
+      <div class="app-icon"><svg viewBox="0 0 24 24"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"></path></svg></div>
+      <div class="app-title">Pandemic Response</div>
+      <div class="app-desc">Deployed during COVID-19 disinfection drives by government agencies across India. Our ULV atomisers were used for public space sanitisation at scale.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY US ══ -->
+<section class="section" id="about" style="padding: 84px 80px;">
+  <div class="section-header">
+    <div class="section-eyebrow">Why IndiFog Engineering</div>
+    <div class="section-title">Built for <span>Professionals</span></div>
+    <div class="section-line"></div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card" style="border-radius: 4px;">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4l5 2.18V11c0 3.5-2.33 6.79-5 7.93C9.33 17.79 7 14.5 7 11V7.18L12 5z"></path></svg></div>
+      <div class="why-title">Industrial-Grade Build</div>
+      <div class="why-desc">Stainless steel tanks, corrosion-resistant hoses, and heavy-duty nozzle components built to withstand chemical exposure and daily field use in harsh conditions.</div>
+    </div>
+    <div class="why-card" style="border-radius: 4px;">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"></path></svg></div>
+      <div class="why-title">Precise Droplet Control</div>
+      <div class="why-desc">Adjustable flow rate and droplet size settings let operators optimise efficacy — smaller droplets for indoor airborne use, larger for outdoor residual treatment.</div>
+    </div>
+    <div class="why-card" style="border-radius: 4px;">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"></path></svg></div>
+      <div class="why-title">Full After-Sales Support</div>
+      <div class="why-desc">Service engineers available pan-India. Genuine spare parts, nozzle replacements, and seal kits stocked. On-site training provided for municipal and commercial clients.</div>
+    </div>
+    <div class="why-card" style="border-radius: 4px;">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-6h2v6zm0-8h-2V6.5h2V8.5z"></path></svg></div>
+      <div class="why-title">WHO-Compatible Formulations</div>
+      <div class="why-desc">Our machines are compatible with WHO-recommended insecticide formulations including Malathion, Deltamethrin, and Cypermethrin — used in national vector control programmes.</div>
+    </div>
+    <div class="why-card" style="border-radius: 4px;">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M5 4v3H1l4 4-4 4h4v3l7-7zM19 4l-7 7 7 7v-3h4l-4-4 4-4h-4z"></path></svg></div>
+      <div class="why-title">Portable &amp; Lightweight</div>
+      <div class="why-desc">Ergonomic designs with padded harnesses and balanced weight distribution let operators work for extended periods without fatigue — critical during outbreak response.</div>
+    </div>
+    <div class="why-card" style="border-radius: 4px;">
+      <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"></path></svg></div>
+      <div class="why-title">Government Empanelled</div>
+      <div class="why-desc">IndiFog Engineering Works machines are empanelled with state health departments and municipal corporations for annual vector control procurement across India.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<div class="contact-strip" id="contact">
+  <div>
+    <h2>Fight Mosquitoes<br><span>At Scale.</span></h2>
+    <p>Get expert advice on the right fogging machine for your application. Our engineers will match you to the correct model, capacity, and chemical formulation within 24 hours.</p>
+  </div>
+  <div class="contact-actions">
+    <a href="tel:+919910859625" class="btn-outline">📞 Call Now</a>
+    <a href="mailto:imdshakeel@hotmail.com" class="btn-primary">Send Enquiry</a>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:0">
+        <div class="nav-logo-icon" style="width:34px;height:34px">
+          <svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:white"><path d="M12 2a7 7 0 017 7c0 2.5-1.3 4.7-3.3 6H8.3A7 7 0 015 9a7 7 0 017-7zM3 17h18v2H3v-2zm2 3h14v2H5v-2z"></path></svg>
+        </div>
+        <div>
+          <div class="logo-text-main" style="font-size:17px">IndiFog <span>ENGINEERING</span></div>
+          <div class="logo-text-sub">Pest Control Division</div>
+        </div>
+      </div>
+      <p>India's trusted manufacturer of professional fogging machines for mosquito control, disinfection, and vector management since 2000. Saveri, Ghaziabad.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#products">Thermal Foggers</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#products">ULV Cold Foggers</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#products">Knapsack Foggers</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#products">Vehicle-Mount Systems</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#products">Disinfection Atomisers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Applications</h4>
+      <ul>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#applications">Municipal Control</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#applications">Agriculture</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#applications">Hospitality</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#applications">Healthcare</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#applications">Industrial</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <ul>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#">Crossing Reupublic, Saveri, Ghaziabad — 201001</a></li>
+        <li><a href="mailto:imdshakeel@hotmail.com">imdshakeel@hotmail.com</a></li>
+        <li><a href="file:///C:/Users/akram.khan/Downloads/indifog_website.html#">Export Enquiries Welcome</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2024 IndiFog Engineering Works. All rights reserved.</div>
+    <div class="footer-badges">
+      <div class="footer-badge">ISO 9001:2015</div>
+      <div class="footer-badge">WHO Compatible</div>
+      <div class="footer-badge">Made in India 🇮🇳</div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══ CONTENT EDITOR ══ -->
+<style>
+/* Gear button */
+#editor-gear {
+  position: fixed; bottom: 28px; right: 28px; z-index: 9999;
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--green); color: white; border: none;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+  transition: transform 0.3s, background 0.2s;
+}
+#editor-gear:hover { background: var(--green-dk); }
+#editor-gear.open { transform: rotate(90deg); background: #555; }
+#editor-gear svg { width: 26px; height: 26px; fill: white; }
+
+/* Overlay */
+#editor-overlay {
+  position: fixed; inset: 0; z-index: 9998;
+  background: rgba(0,0,0,0.5); backdrop-filter: blur(3px);
+  opacity: 0; pointer-events: none; transition: opacity 0.25s;
+}
+#editor-overlay.open { opacity: 1; pointer-events: all; }
+
+/* Panel */
+#editor-panel {
+  position: fixed; top: 0; right: -480px; z-index: 9999;
+  width: 460px; height: 100vh;
+  background: #0f1a12; border-left: 1px solid rgba(110,232,154,0.15);
+  display: flex; flex-direction: column;
+  transition: right 0.3s cubic-bezier(0.4,0,0.2,1);
+  font-family: 'Inter', sans-serif;
+  box-shadow: -8px 0 40px rgba(0,0,0,0.5);
+}
+#editor-panel.open { right: 0; }
+
+/* Panel header */
+#editor-header {
+  padding: 20px 24px 16px;
+  background: #0a1209;
+  border-bottom: 1px solid rgba(110,232,154,0.12);
+  display: flex; align-items: center; justify-content: space-between; flex-shrink: 0;
+}
+#editor-header h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 20px; font-weight: 800; text-transform: uppercase;
+  color: #6ee89a; letter-spacing: 1px; margin: 0;
+}
+#editor-header p { font-size: 11px; color: #5a8a65; margin: 3px 0 0; }
+#editor-close {
+  background: none; border: none; cursor: pointer;
+  color: #5a8a65; font-size: 22px; line-height: 1; padding: 4px; transition: color 0.2s;
+}
+#editor-close:hover { color: white; }
+
+/* Tab bar */
+#editor-tabs {
+  display: flex; gap: 0; flex-shrink: 0;
+  border-bottom: 1px solid rgba(110,232,154,0.1);
+  background: #0a1209;
+  overflow-x: auto;
+}
+.etab {
+  padding: 10px 14px; font-size: 11px; font-weight: 600; letter-spacing: 0.8px;
+  text-transform: uppercase; color: #5a8a65; border: none; background: none;
+  cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap;
+  transition: color 0.2s, border-color 0.2s;
+}
+.etab:hover { color: #9ee8b8; }
+.etab.active { color: #6ee89a; border-bottom-color: #6ee89a; }
+
+/* Scrollable body */
+#editor-body {
+  flex: 1; overflow-y: auto; padding: 20px 24px;
+  scrollbar-width: thin; scrollbar-color: #1e5a28 transparent;
+}
+#editor-body::-webkit-scrollbar { width: 4px; }
+#editor-body::-webkit-scrollbar-track { background: transparent; }
+#editor-body::-webkit-scrollbar-thumb { background: #1e5a28; border-radius: 2px; }
+
+/* Tab panes */
+.epane { display: none; }
+.epane.active { display: block; }
+
+/* Field groups */
+.efield-group {
+  margin-bottom: 22px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(110,232,154,0.08);
+  border-radius: 8px; padding: 16px;
+}
+.efield-group-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+  color: #6ee89a; margin-bottom: 14px;
+  display: flex; align-items: center; gap: 8px;
+}
+.efield-group-title::before {
+  content: ''; width: 4px; height: 14px; background: #6ee89a; border-radius: 2px;
+}
+
+.efield { margin-bottom: 12px; }
+.efield:last-child { margin-bottom: 0; }
+.efield label {
+  display: block; font-size: 10px; font-weight: 600; letter-spacing: 1.5px;
+  text-transform: uppercase; color: #5a8a65; margin-bottom: 5px;
+}
+.efield input, .efield textarea, .efield select {
+  width: 100%; background: rgba(0,0,0,0.3);
+  border: 1px solid rgba(110,232,154,0.15); border-radius: 5px;
+  color: #d4f0dc; font-family: 'Inter', sans-serif; font-size: 13px;
+  padding: 8px 10px; outline: none; transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+.efield input:focus, .efield textarea:focus {
+  border-color: rgba(110,232,154,0.5);
+  background: rgba(30,122,58,0.08);
+}
+.efield textarea { resize: vertical; min-height: 70px; line-height: 1.5; }
+.efield select { cursor: pointer; }
+.efield select option { background: #0f1a12; }
+
+/* Color swatch row */
+.color-row { display: flex; gap: 8px; align-items: center; }
+.color-row input[type="color"] {
+  width: 40px; height: 36px; padding: 2px 3px; cursor: pointer; flex-shrink: 0;
+}
+.color-row input[type="text"] { flex: 1; }
+
+/* Stats mini grid */
+.stats-edit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+/* Product card inside editor */
+.eprod-card {
+  background: rgba(0,0,0,0.2); border: 1px solid rgba(110,232,154,0.1);
+  border-radius: 6px; padding: 12px; margin-bottom: 10px;
+}
+.eprod-card-title {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  color: #9ee8b8; margin-bottom: 10px;
+}
+
+/* Footer */
+#editor-footer {
+  padding: 16px 24px; flex-shrink: 0;
+  background: #0a1209; border-top: 1px solid rgba(110,232,154,0.12);
+  display: flex; gap: 10px;
+}
+.ebtn-apply {
+  flex: 1; background: var(--green); color: white; border: none;
+  padding: 12px; border-radius: 5px; cursor: pointer;
+  font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  transition: background 0.2s;
+}
+.ebtn-apply:hover { background: var(--green-dk); }
+.ebtn-download {
+  background: rgba(255,255,255,0.06); color: #9ee8b8;
+  border: 1px solid rgba(110,232,154,0.2); padding: 12px 16px;
+  border-radius: 5px; cursor: pointer; font-size: 12px; font-weight: 600;
+  transition: background 0.2s;
+}
+.ebtn-download:hover { background: rgba(110,232,154,0.1); }
+
+/* Toast */
+#editor-toast {
+  position: fixed; bottom: 100px; right: 28px; z-index: 10000;
+  background: var(--green); color: white;
+  padding: 10px 20px; border-radius: 6px;
+  font-size: 13px; font-weight: 600;
+  transform: translateY(20px); opacity: 0;
+  transition: all 0.3s; pointer-events: none;
+}
+#editor-toast.show { transform: translateY(0); opacity: 1; }
+</style>
+
+<!-- Gear button -->
+<button id="editor-gear" title="Edit website content" onclick="toggleEditor()" class="">
+  <svg viewBox="0 0 24 24"><path d="M19.14,12.94c0.04-0.3,0.06-0.61,0.06-0.94c0-0.32-0.02-0.64-0.07-0.94l2.03-1.58c0.18-0.14,0.23-0.41,0.12-0.61 l-1.92-3.32c-0.12-0.22-0.37-0.29-0.59-0.22l-2.39,0.96c-0.5-0.38-1.03-0.7-1.62-0.94L14.4,2.81c-0.04-0.24-0.24-0.41-0.48-0.41 h-3.84c-0.24,0-0.43,0.17-0.47,0.41L9.25,5.35C8.66,5.59,8.12,5.92,7.63,6.29L5.24,5.33c-0.22-0.08-0.47,0-0.59,0.22L2.74,8.87 C2.62,9.08,2.66,9.34,2.86,9.48l2.03,1.58C4.84,11.36,4.8,11.69,4.8,12s0.02,0.64,0.07,0.94l-2.03,1.58 c-0.18,0.14-0.23,0.41-0.12,0.61l1.92,3.32c0.12,0.22,0.37,0.29,0.59,0.22l2.39-0.96c0.5,0.38,1.03,0.7,1.62,0.94l0.36,2.54 c0.05,0.24,0.24,0.41,0.48,0.41h3.84c0.24,0,0.44-0.17,0.47-0.41l0.36-2.54c0.59-0.24,1.13-0.56,1.62-0.94l2.39,0.96 c0.22,0.08,0.47,0,0.59-0.22l1.92-3.32c0.12-0.22,0.07-0.47-0.12-0.61L19.14,12.94z M12,15.6c-1.98,0-3.6-1.62-3.6-3.6 s1.62-3.6,3.6-3.6s3.6,1.62,3.6,3.6S13.98,15.6,12,15.6z"></path></svg>
+</button>
+
+<div id="editor-overlay" onclick="toggleEditor()" class=""></div>
+
+<!-- Editor Panel -->
+<div id="editor-panel" class="">
+  <div id="editor-header">
+    <div>
+      <h3>⚙ Site Editor</h3>
+      <p>Edit content · No coding needed</p>
+    </div>
+    <button id="editor-close" onclick="toggleEditor()">✕</button>
+  </div>
+
+  <div id="editor-tabs">
+    <button class="etab active" onclick="switchTab(&#39;general&#39;)">General</button>
+    <button class="etab" onclick="switchTab(&#39;hero&#39;)">Hero</button>
+    <button class="etab" onclick="switchTab(&#39;stats&#39;)">Stats</button>
+    <button class="etab" onclick="switchTab(&#39;products&#39;)">Products</button>
+    <button class="etab" onclick="switchTab(&#39;contact&#39;)">Contact</button>
+    <button class="etab" onclick="switchTab(&#39;style&#39;)">Style</button>
+  </div>
+
+  <div id="editor-body">
+
+    <!-- GENERAL TAB -->
+    <div class="epane active" id="pane-general">
+      <div class="efield-group">
+        <div class="efield-group-title">Company Identity</div>
+        <div class="efield"><label>Company Name (Part 1)</label><input type="text" id="e-company1" value="IndiFog"></div>
+        <div class="efield"><label>Company Name (Part 2 — highlighted)</label><input type="text" id="e-company2" value="ENGINEERING"></div>
+        <div class="efield"><label>Tagline / Sub-text</label><input type="text" id="e-tagline-sub" value="Pest Control Division"></div>
+        <div class="efield"><label>Page Title (browser tab)</label><input type="text" id="e-page-title" value="IndiFog Engineering Works — Fogging Machines"></div>
+      </div>
+      <div class="efield-group">
+        <div class="efield-group-title">Navigation Links</div>
+        <div class="efield"><label>Link 1</label><input type="text" id="e-nav1" value="Products"></div>
+        <div class="efield"><label>Link 2</label><input type="text" id="e-nav2" value="How It Works"></div>
+        <div class="efield"><label>Link 3</label><input type="text" id="e-nav3" value="Applications"></div>
+        <div class="efield"><label>Link 4</label><input type="text" id="e-nav4" value="About"></div>
+        <div class="efield"><label>CTA Button Text</label><input type="text" id="e-nav-cta" value="Get a Quote"></div>
+      </div>
+      <div class="efield-group">
+        <div class="efield-group-title">Footer</div>
+        <div class="efield"><label>Footer Company Name</label><input type="text" id="e-footer-name" value="IndiFog Engineering Works"></div>
+        <div class="efield"><label>Footer About Text</label><textarea id="e-footer-about">India's trusted manufacturer of professional fogging machines for mosquito control, disinfection, and vector management since 2000. Saveri, Ghaziabad.</textarea></div>
+        <div class="efield"><label>Copyright Year &amp; Text</label><input type="text" id="e-footer-copy" value="© 2024 IndiFog Engineering Works. All rights reserved."></div>
+        <div class="efield"><label>Badge 1</label><input type="text" id="e-badge1" value="ISO 9001:2015"></div>
+        <div class="efield"><label>Badge 2</label><input type="text" id="e-badge2" value="WHO Compatible"></div>
+        <div class="efield"><label>Badge 3</label><input type="text" id="e-badge3" value="Made in India 🇮🇳"></div>
+      </div>
+    </div>
+
+    <!-- HERO TAB -->
+    <div class="epane" id="pane-hero">
+      <div class="efield-group">
+        <div class="efield-group-title">Hero Banner</div>
+        <div class="efield"><label>Eyebrow Badge Text</label><input type="text" id="e-hero-eyebrow" value="Professional Pest Control Equipment"></div>
+        <div class="efield"><label>Headline Line 1</label><input type="text" id="e-hero-h1a" value="FOGGING"></div>
+        <div class="efield"><label>Headline Line 2</label><input type="text" id="e-hero-h1b" value="MACHINES"></div>
+        <div class="efield"><label>Headline Line 3 (highlighted)</label><input type="text" id="e-hero-h1c" value="THAT WORK"></div>
+        <div class="efield"><label>Tagline paragraph</label><textarea id="e-hero-tagline">Industrial-grade thermal &amp; ULV fogging machines for mosquito control, disinfection &amp; vector management. Trusted by municipalities, farms and hotels across 20+ countries.</textarea></div>
+        <div class="efield"><label>Button 1 Text</label><input type="text" id="e-hero-btn1" value="Browse Machines"></div>
+        <div class="efield"><label>Button 2 Text</label><input type="text" id="e-hero-btn2" value="Request a Demo"></div>
+      </div>
+      <div class="efield-group">
+        <div class="efield-group-title">Hero Machine Card</div>
+        <div class="efield"><label>Card Header Text</label><input type="text" id="e-card-header" value="Featured Model"></div>
+        <div class="efield"><label>Card Badge Text</label><input type="text" id="e-card-badge" value="Bestseller"></div>
+        <div class="efield"><label>Stat 1 Value</label><input type="text" id="e-stat1v" value="8L"></div>
+        <div class="efield"><label>Stat 1 Label</label><input type="text" id="e-stat1l" value="Tank"></div>
+        <div class="efield"><label>Stat 2 Value</label><input type="text" id="e-stat2v" value="ULV"></div>
+        <div class="efield"><label>Stat 2 Label</label><input type="text" id="e-stat2l" value="Type"></div>
+        <div class="efield"><label>Stat 3 Value</label><input type="text" id="e-stat3v" value="400m²"></div>
+        <div class="efield"><label>Stat 3 Label</label><input type="text" id="e-stat3l" value="Coverage"></div>
+      </div>
+    </div>
+
+    <!-- STATS STRIP TAB -->
+    <div class="epane" id="pane-stats">
+      <div class="efield-group">
+        <div class="efield-group-title">Stats Strip (Green Bar)</div>
+        <div class="stats-edit-grid">
+          <div class="efield"><label>Stat 1 Number</label><input type="text" id="e-strip1n" value="30+"></div>
+          <div class="efield"><label>Stat 1 Label</label><input type="text" id="e-strip1l" value="Years Manufacturing"></div>
+          <div class="efield"><label>Stat 2 Number</label><input type="text" id="e-strip2n" value="1000+"></div>
+          <div class="efield"><label>Stat 2 Label</label><input type="text" id="e-strip2l" value="Units Deployed"></div>
+          <div class="efield"><label>Stat 3 Number</label><input type="text" id="e-strip3n" value="20+"></div>
+          <div class="efield"><label>Stat 3 Label</label><input type="text" id="e-strip3l" value="Countries Served"></div>
+          <div class="efield"><label>Stat 4 Number</label><input type="text" id="e-strip4n" value="ISO"></div>
+          <div class="efield"><label>Stat 4 Label</label><input type="text" id="e-strip4l" value="Certified Quality"></div>
+        </div>
+      </div>
+      <div class="efield-group">
+        <div class="efield-group-title">Section Headers</div>
+        <div class="efield"><label>Products Section Title</label><input type="text" id="e-sec-products" value="Fogging Machine Models"></div>
+        <div class="efield"><label>Products Description</label><textarea id="e-sec-products-desc">From backpack hand-held foggers to vehicle-mounted mist blowers — choose the right machine for your application and scale.</textarea></div>
+        <div class="efield"><label>Applications Section Title</label><input type="text" id="e-sec-apps" value="Fogging Applications"></div>
+        <div class="efield"><label>Why Us Section Title</label><input type="text" id="e-sec-why" value="Built for Professionals"></div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS TAB -->
+    <div class="epane" id="pane-products">
+      <p style="font-size:12px;color:#5a8a65;margin-bottom:16px;">Edit the 6 product cards shown on the website.</p>
+
+      <div class="eprod-card">
+        <div class="eprod-card-title">Product 1 — Flagship (Wide Card)</div>
+        <div class="efield"><label>Category</label><input type="text" id="p1-cat" value="Thermal Fogger — Backpack"></div>
+        <div class="efield"><label>Name</label><input type="text" id="p1-name" value="Faith Fog Pro-15 Thermal Fogger"></div>
+        <div class="efield"><label>Description</label><textarea id="p1-desc">Our flagship backpack thermal fogger with a 15-litre stainless steel tank. Generates a dense hot fog ideal for outdoor mosquito control across large parks, farmlands, and residential estates.</textarea></div>
+        <div class="efield"><label>Spec 1 Key → Value</label><input type="text" id="p1-s1" value="Tank Capacity → 15 Litres"></div>
+        <div class="efield"><label>Spec 2 Key → Value</label><input type="text" id="p1-s2" value="Droplet Size → 10 – 50 µm"></div>
+        <div class="efield"><label>Spec 3 Key → Value</label><input type="text" id="p1-s3" value="Output Rate → Up to 40 L/hr"></div>
+        <div class="efield"><label>Badge Text</label><input type="text" id="p1-badge" value="Bestseller"></div>
+      </div>
+
+      <div class="eprod-card">
+        <div class="eprod-card-title">Product 2 — ULV Electric</div>
+        <div class="efield"><label>Category</label><input type="text" id="p2-cat" value="ULV Cold Fogger"></div>
+        <div class="efield"><label>Name</label><input type="text" id="p2-name" value="FEW ULV-6 Electric Cold Fogger"></div>
+        <div class="efield"><label>Description</label><textarea id="p2-desc">Battery-powered cold fogger for indoor spaces. Silent motor, no combustion — safe to use in hospitals, hotels, and food processing areas.</textarea></div>
+        <div class="efield"><label>Spec 1</label><input type="text" id="p2-s1" value="Tank → 6 Litres"></div>
+        <div class="efield"><label>Spec 2</label><input type="text" id="p2-s2" value="Power → 1200W Electric"></div>
+        <div class="efield"><label>Badge</label><input type="text" id="p2-badge" value="Hand-held ULV"></div>
+      </div>
+
+      <div class="eprod-card">
+        <div class="eprod-card-title">Product 3 — Pulse-Jet</div>
+        <div class="efield"><label>Category</label><input type="text" id="p3-cat" value="Pulse-Jet Thermal Fogger"></div>
+        <div class="efield"><label>Name</label><input type="text" id="p3-name" value="FEW PJ-3000 Pulse-Jet Fogger"></div>
+        <div class="efield"><label>Description</label><textarea id="p3-desc">Self-sustained pulse-jet engine fogger — no external power needed. Ideal for large outdoor areas like paddy fields, plantations and municipal zones.</textarea></div>
+        <div class="efield"><label>Spec 1</label><input type="text" id="p3-s1" value="Tank → 3 Litres"></div>
+        <div class="efield"><label>Spec 2</label><input type="text" id="p3-s2" value="Engine → Pulse-Jet, Petrol"></div>
+        <div class="efield"><label>Badge</label><input type="text" id="p3-badge" value="Heavy Duty"></div>
+      </div>
+
+      <div class="eprod-card">
+        <div class="eprod-card-title">Product 4 — Knapsack</div>
+        <div class="efield"><label>Category</label><input type="text" id="p4-cat" value="Knapsack ULV Fogger"></div>
+        <div class="efield"><label>Name</label><input type="text" id="p4-name" value="FEW-KS10 Knapsack Mist Blower"></div>
+        <div class="efield"><label>Description</label><textarea id="p4-desc">Comfortable back-mounted cold fogger with 10-litre tank. Used by municipalities and vector control teams for systematic neighbourhood spraying campaigns.</textarea></div>
+        <div class="efield"><label>Spec 1</label><input type="text" id="p4-s1" value="Tank → 10 Litres"></div>
+        <div class="efield"><label>Spec 2</label><input type="text" id="p4-s2" value="Motor → Electric, Brushless"></div>
+        <div class="efield"><label>Badge</label><input type="text" id="p4-badge" value="Knapsack"></div>
+      </div>
+
+      <div class="eprod-card">
+        <div class="eprod-card-title">Product 5 — Vehicle Mount</div>
+        <div class="efield"><label>Category</label><input type="text" id="p5-cat" value="Vehicle-Mounted Fogger"></div>
+        <div class="efield"><label>Name</label><input type="text" id="p5-name" value="FEW Vehicle Fog-50 Mist Blower"></div>
+        <div class="efield"><label>Description</label><textarea id="p5-desc">50-litre truck-mounted thermal fogger system for large-scale vector control. Powers through entire villages or industrial campuses in a single pass.</textarea></div>
+        <div class="efield"><label>Spec 1</label><input type="text" id="p5-s1" value="Tank → 50 Litres"></div>
+        <div class="efield"><label>Spec 2</label><input type="text" id="p5-s2" value="Coverage → 5000+ m²/min"></div>
+        <div class="efield"><label>Badge</label><input type="text" id="p5-badge" value="Vehicle Mount"></div>
+      </div>
+
+      <div class="eprod-card">
+        <div class="eprod-card-title">Product 6 — Atomiser</div>
+        <div class="efield"><label>Category</label><input type="text" id="p6-cat" value="Disinfection Atomiser"></div>
+        <div class="efield"><label>Name</label><input type="text" id="p6-name" value="FEW Disinfect-8 ULV Atomiser"></div>
+        <div class="efield"><label>Description</label><textarea id="p6-desc">360° rotating nozzle head atomiser for indoor disinfection. Widely used in hospitals, schools, meat processing plants, and cold storage facilities.</textarea></div>
+        <div class="efield"><label>Spec 1</label><input type="text" id="p6-s1" value="Tank → 8 Litres"></div>
+        <div class="efield"><label>Spec 2</label><input type="text" id="p6-s2" value="Power → 1500W / 220V"></div>
+        <div class="efield"><label>Badge</label><input type="text" id="p6-badge" value="Atomiser"></div>
+      </div>
+    </div>
+
+    <!-- CONTACT TAB -->
+    <div class="epane" id="pane-contact">
+      <div class="efield-group">
+        <div class="efield-group-title">Contact Strip</div>
+        <div class="efield"><label>Headline Line 1</label><input type="text" id="e-contact-h1" value="Fight Mosquitoes"></div>
+        <div class="efield"><label>Headline Line 2 (highlighted)</label><input type="text" id="e-contact-h2" value="At Scale."></div>
+        <div class="efield"><label>Sub-text</label><textarea id="e-contact-p">Get expert advice on the right fogging machine for your application. Our engineers will match you to the correct model, capacity, and chemical formulation within 24 hours.</textarea></div>
+        <div class="efield"><label>Call Button Text</label><input type="text" id="e-contact-btn1" value="📞 Call Now"></div>
+        <div class="efield"><label>Email Button Text</label><input type="text" id="e-contact-btn2" value="Send Enquiry"></div>
+      </div>
+      <div class="efield-group">
+        <div class="efield-group-title">Contact Details</div>
+        <div class="efield"><label>Phone Number</label><input type="text" id="e-phone" value="+91 99108 59625"></div>
+        <div class="efield"><label>Email Address</label><input type="text" id="e-email" value="imdshakeel@hotmail.com"></div>
+        <div class="efield"><label>Address</label><input type="text" id="e-address" value="Saveri, Ghaziabad — 201001"></div>
+      </div>
+    </div>
+
+    <!-- STYLE TAB -->
+    <div class="epane" id="pane-style">
+      <div class="efield-group">
+        <div class="efield-group-title">Brand Colors</div>
+        <div class="efield">
+          <label>Primary (Green)</label>
+          <div class="color-row">
+            <input type="color" id="e-color-green" value="#1E7A3A" oninput="syncColorText(&#39;green&#39;)">
+            <input type="text" id="e-color-green-text" value="#1E7A3A" oninput="syncColorPicker(&#39;green&#39;)">
+          </div>
+        </div>
+        <div class="efield">
+          <label>Dark Background</label>
+          <div class="color-row">
+            <input type="color" id="e-color-steel" value="#14201A" oninput="syncColorText(&#39;steel&#39;)">
+            <input type="text" id="e-color-steel-text" value="#14201A" oninput="syncColorPicker(&#39;steel&#39;)">
+          </div>
+        </div>
+        <div class="efield">
+          <label>Accent / Gold</label>
+          <div class="color-row">
+            <input type="color" id="e-color-gold" value="#D4A020" oninput="syncColorText(&#39;gold&#39;)">
+            <input type="text" id="e-color-gold-text" value="#D4A020" oninput="syncColorPicker(&#39;gold&#39;)">
+          </div>
+        </div>
+        <div class="efield">
+          <label>Frost (Light BG)</label>
+          <div class="color-row">
+            <input type="color" id="e-color-frost" value="#EDF5EF" oninput="syncColorText(&#39;frost&#39;)">
+            <input type="text" id="e-color-frost-text" value="#EDF5EF" oninput="syncColorPicker(&#39;frost&#39;)">
+          </div>
+        </div>
+      </div>
+      <div class="efield-group">
+        <div class="efield-group-title">Typography</div>
+        <div class="efield">
+          <label>Display Font</label>
+          <select id="e-font-display">
+            <option value="&#39;Barlow Condensed&#39;, sans-serif">Barlow Condensed (current)</option>
+            <option value="&#39;Oswald&#39;, sans-serif">Oswald</option>
+            <option value="&#39;Bebas Neue&#39;, cursive">Bebas Neue</option>
+            <option value="&#39;Roboto Condensed&#39;, sans-serif">Roboto Condensed</option>
+            <option value="&#39;Anton&#39;, sans-serif">Anton</option>
+          </select>
+        </div>
+        <div class="efield">
+          <label>Body Font</label>
+          <select id="e-font-body">
+            <option value="&#39;Inter&#39;, sans-serif">Inter (current)</option>
+            <option value="&#39;Roboto&#39;, sans-serif">Roboto</option>
+            <option value="&#39;Open Sans&#39;, sans-serif">Open Sans</option>
+            <option value="&#39;Lato&#39;, sans-serif">Lato</option>
+            <option value="&#39;Source Sans 3&#39;, sans-serif">Source Sans 3</option>
+          </select>
+        </div>
+      </div>
+      <div class="efield-group">
+        <div class="efield-group-title">Layout</div>
+        <div class="efield">
+          <label>Border Radius Style</label>
+          <select id="e-radius">
+            <option value="4px">Sharp (4px) — current</option>
+            <option value="8px">Rounded (8px)</option>
+            <option value="16px">Pill-ish (16px)</option>
+            <option value="0px">Zero — flat edges</option>
+          </select>
+        </div>
+        <div class="efield">
+          <label>Section Padding</label>
+          <select id="e-padding">
+            <option value="84px 80px">Spacious (current)</option>
+            <option value="60px 48px">Compact</option>
+            <option value="100px 100px">Airy</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /editor-body -->
+
+  <div id="editor-footer">
+    <button class="ebtn-apply" onclick="applyChanges()">✓ Apply Changes</button>
+    <button class="ebtn-download" onclick="downloadHTML()" title="Save as HTML file">⬇ Save HTML</button>
+  </div>
+</div>
+
+<div id="editor-toast" class="show">Changes applied!</div>
+
+<script>
+// ── TOGGLE PANEL ──
+function toggleEditor() {
+  const panel = document.getElementById('editor-panel');
+  const overlay = document.getElementById('editor-overlay');
+  const gear = document.getElementById('editor-gear');
+  panel.classList.toggle('open');
+  overlay.classList.toggle('open');
+  gear.classList.toggle('open');
+}
+
+// ── SWITCH TAB ──
+function switchTab(name) {
+  document.querySelectorAll('.etab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.epane').forEach(p => p.classList.remove('active'));
+  document.querySelector(`[onclick="switchTab('${name}')"]`).classList.add('active');
+  document.getElementById('pane-' + name).classList.add('active');
+}
+
+// ── COLOR SYNC ──
+function syncColorText(key) {
+  document.getElementById('e-color-' + key + '-text').value =
+    document.getElementById('e-color-' + key).value;
+}
+function syncColorPicker(key) {
+  const val = document.getElementById('e-color-' + key + '-text').value;
+  if (/^#[0-9a-fA-F]{6}$/.test(val))
+    document.getElementById('e-color-' + key).value = val;
+}
+
+// ── HELPER: set text of first matching element ──
+function setText(sel, val) {
+  const el = document.querySelector(sel);
+  if (el) el.textContent = val;
+}
+function setHTML(sel, val) {
+  const el = document.querySelector(sel);
+  if (el) el.innerHTML = val;
+}
+function setAttr(sel, attr, val) {
+  const el = document.querySelector(sel);
+  if (el) el.setAttribute(attr, val);
+}
+function setAllText(sel, val) {
+  document.querySelectorAll(sel).forEach(el => el.textContent = val);
+}
+function parseSpec(str) {
+  const [k, v] = str.split('→').map(s => s.trim());
+  return { k: k || '', v: v || '' };
+}
+
+// ── APPLY ALL CHANGES ──
+function applyChanges() {
+
+  // ── GENERAL ──
+  const c1 = g('e-company1'), c2 = g('e-company2');
+  document.querySelectorAll('.logo-text-main').forEach(el => {
+    el.innerHTML = c1 + ' <span>' + c2 + '</span>';
+  });
+  setAllText('.logo-text-sub', g('e-tagline-sub'));
+  document.title = g('e-page-title');
+
+  // Nav links
+  const navLinks = document.querySelectorAll('.nav-links a');
+  if (navLinks[0]) navLinks[0].textContent = g('e-nav1');
+  if (navLinks[1]) navLinks[1].textContent = g('e-nav2');
+  if (navLinks[2]) navLinks[2].textContent = g('e-nav3');
+  if (navLinks[3]) navLinks[3].textContent = g('e-nav4');
+  setText('.nav-cta', g('e-nav-cta'));
+
+  // Footer
+  setText('.footer-copy', g('e-footer-copy'));
+  setText('.footer-brand p', g('e-footer-about'));
+  const badges = document.querySelectorAll('.footer-badge');
+  if (badges[0]) badges[0].textContent = g('e-badge1');
+  if (badges[1]) badges[1].textContent = g('e-badge2');
+  if (badges[2]) badges[2].textContent = g('e-badge3');
+
+  // ── HERO ──
+  setText('.hero-eyebrow', g('e-hero-eyebrow'));
+  const h1 = document.querySelector('.hero h1');
+  if (h1) h1.innerHTML = g('e-hero-h1a') + '<br>' + g('e-hero-h1b') + '<br><em>' + g('e-hero-h1c') + '</em>';
+  const tagEl = document.querySelector('.hero-tagline');
+  if (tagEl) tagEl.innerHTML = g('e-hero-tagline');
+  const heroBtns = document.querySelectorAll('.hero-actions a');
+  if (heroBtns[0]) heroBtns[0].textContent = g('e-hero-btn1');
+  if (heroBtns[1]) heroBtns[1].textContent = g('e-hero-btn2');
+  setText('.hero-card-header span', g('e-card-header'));
+  setText('.hero-card-badge', g('e-card-badge'));
+  const hstats = document.querySelectorAll('.hstat-val');
+  const hstatL = document.querySelectorAll('.hstat-lbl');
+  if (hstats[0]) hstats[0].textContent = g('e-stat1v');
+  if (hstatL[0]) hstatL[0].textContent = g('e-stat1l');
+  if (hstats[1]) hstats[1].textContent = g('e-stat2v');
+  if (hstatL[1]) hstatL[1].textContent = g('e-stat2l');
+  if (hstats[2]) hstats[2].textContent = g('e-stat3v');
+  if (hstatL[2]) hstatL[2].textContent = g('e-stat3l');
+
+  // ── STATS STRIP ──
+  const snums = document.querySelectorAll('.stat-num');
+  const slbls = document.querySelectorAll('.stat-label');
+  [[0,'e-strip1n','e-strip1l'],[1,'e-strip2n','e-strip2l'],
+   [2,'e-strip3n','e-strip3l'],[3,'e-strip4n','e-strip4l']].forEach(([i,nk,lk]) => {
+    if (snums[i]) snums[i].textContent = g(nk);
+    if (slbls[i]) slbls[i].textContent = g(lk);
+  });
+
+  // Section headers
+  applySecHeader('#products .section-title', g('e-sec-products'));
+  const prodDesc = document.querySelector('#products .section-desc');
+  if (prodDesc) prodDesc.textContent = g('e-sec-products-desc');
+  applySecHeader('#applications .section-title', g('e-sec-apps'));
+  applySecHeader('#about .section-title', g('e-sec-why'));
+
+  // ── PRODUCTS ──
+  applyProduct(1); applyProduct(2); applyProduct(3);
+  applyProduct(4); applyProduct(5); applyProduct(6);
+
+  // ── CONTACT ──
+  const ch = document.querySelector('.contact-strip h2');
+  if (ch) ch.innerHTML = g('e-contact-h1') + '<br><span>' + g('e-contact-h2') + '</span>';
+  const cp = document.querySelector('.contact-strip p');
+  if (cp) cp.textContent = g('e-contact-p');
+  const cbts = document.querySelectorAll('.contact-actions a');
+  if (cbts[0]) { cbts[0].textContent = g('e-contact-btn1'); cbts[0].href = 'tel:' + g('e-phone').replace(/\s/g,''); }
+  if (cbts[1]) { cbts[1].textContent = g('e-contact-btn2'); cbts[1].href = 'mailto:' + g('e-email'); }
+  // Footer contact list
+  const fcol = document.querySelectorAll('.footer-col');
+  const contactCol = fcol[fcol.length-1];
+  if (contactCol) {
+    const lis = contactCol.querySelectorAll('li a');
+    if (lis[0]) lis[0].textContent = g('e-address');
+    if (lis[1]) { lis[1].textContent = g('e-email'); lis[1].href = 'mailto:' + g('e-email'); }
+  }
+
+  // ── STYLE ──
+  const root = document.documentElement;
+  root.style.setProperty('--green', g('e-color-green-text') || g('e-color-green'));
+  root.style.setProperty('--steel', g('e-color-steel-text') || g('e-color-steel'));
+  root.style.setProperty('--gold',  g('e-color-gold-text')  || g('e-color-gold'));
+  root.style.setProperty('--frost', g('e-color-frost-text') || g('e-color-frost'));
+  root.style.setProperty('--font-display', document.getElementById('e-font-display').value);
+  root.style.setProperty('--font-body',    document.getElementById('e-font-body').value);
+
+  // Border radius: apply to cards
+  const r = document.getElementById('e-radius').value;
+  document.querySelectorAll('.product-card,.why-card,.app-tile,.how-step,.hero-card')
+    .forEach(el => el.style.borderRadius = r);
+
+  // Section padding
+  const pad = document.getElementById('e-padding').value;
+  document.querySelectorAll('.section').forEach(el => el.style.padding = pad);
+
+  showToast('Changes applied!');
+}
+
+function g(id) { return document.getElementById(id).value; }
+
+function applySecHeader(sel, val) {
+  const el = document.querySelector(sel);
+  if (!el) return;
+  // keep <span> for second word
+  const parts = val.split(' ');
+  if (parts.length > 1) {
+    el.innerHTML = parts.slice(0,-1).join(' ') + ' <span>' + parts[parts.length-1] + '</span>';
+  } else {
+    el.textContent = val;
+  }
+}
+
+function applyProduct(n) {
+  // Find product cards by order (skip the featured wide card which is card 1)
+  const allCards = document.querySelectorAll('.product-card');
+  const card = allCards[n-1];
+  if (!card) return;
+  const cat  = card.querySelector('.product-category');
+  const name = card.querySelector('.product-name');
+  const desc = card.querySelector('.product-desc');
+  const badge= card.querySelector('.product-badge');
+  const specs= card.querySelectorAll('.spec-val');
+  const skeys= card.querySelectorAll('.spec-key');
+  if (cat)  cat.textContent  = g('p'+n+'-cat');
+  if (name) name.textContent = g('p'+n+'-name');
+  if (desc) desc.textContent = g('p'+n+'-desc');
+  if (badge) badge.textContent = g('p'+n+'-badge');
+  [['p'+n+'-s1', 0], ['p'+n+'-s2', 1], ['p'+n+'-s3', 2]].forEach(([id, i]) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const { k, v } = parseSpec(el.value);
+    if (skeys[i]) skeys[i].textContent = k;
+    if (specs[i]) specs[i].textContent = v;
+  });
+}
+
+// ── DOWNLOAD ──
+function downloadHTML() {
+  applyChanges();
+  setTimeout(() => {
+    const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    const blob = new Blob([html], { type: 'text/html' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'indifog_website.html';
+    a.click();
+    showToast('HTML file downloaded!');
+  }, 100);
+}
+
+// ── TOAST ──
+function showToast(msg) {
+  const t = document.getElementById('editor-toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+</script>
+
+
+
+</body></html>
